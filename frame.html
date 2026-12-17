@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>말랑</title>
+</head>
+<body>
+<script>
+/* 과목 하나가 들어가는 빈 자리. 내용은 없고, 바깥 화면(hub.js)이 주는 과목 화면을 그대로 그린다. */
+(function () {
+  var p = window.parent, h = p !== window && p.MALANG_PAGE ? p.MALANG_PAGE(location.hash.slice(1)) : '';
+  if (!h) { if (p === window) location.replace('./'); return; }
+  document.open(); document.write(h); document.close();
+})();
+</script>
+</body>
+</html>
